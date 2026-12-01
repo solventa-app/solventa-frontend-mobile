@@ -43,7 +43,7 @@ jobs:
       - name: Falla si no hay informe de cobertura
         # Sin lcov Sonar publicaría 0 % de cobertura sin avisar.
         run: test -s coverage/lcov.info
-      - uses: SonarSource/sonarqube-scan-action@4d1dc0c91ee400dcf8a6dddf2f705ac36542e304 # v8
+      - uses: SonarSource/sonarqube-scan-action@70bad232163b09d998ea0707ee80c0ec80798c16 # v8
       # Quality gate, métricas y problemas graves en el resumen del run y como artefacto (informativo).
       - name: Reporte de Sonar
         if: always() && env.SONAR_TOKEN != ''
