@@ -54,7 +54,7 @@ dependencies:
   # Título y subtítulo del diálogo del sistema en el idioma de la app (`AndroidAuthMessages`); `local_auth` no los reexporta.
   local_auth_android: ^2.3.0
   shared_preferences: ^2.5.6
-  sentry_flutter: ^10.3.0
+  sentry_flutter: ^10.7.0
   sentry_dio: ^10.2.0
   logging: ^1.3.0
   # HU-M06: mapa de Mapbox con su librería oficial (reemplaza a flutter_map y
